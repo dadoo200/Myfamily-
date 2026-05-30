@@ -1,0 +1,6 @@
+{
+  "name": "طلبات الأسرة",
+  "description": "تطبيق عائلي متكامل لإدارة الطلبات والمهام والتواصل الفعال بين أفراد الأسرة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
